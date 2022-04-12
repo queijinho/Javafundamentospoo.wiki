@@ -18,5 +18,7 @@ Utilizado para abandonar uma estrutura de repetição ou seleção
 > ## **3.Class:**
 É conjunto de objetos. Uma classe define um tipo de objetos, sendo concreta ou abstrata.
 
+***
+
   
 
