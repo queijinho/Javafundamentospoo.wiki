@@ -1,3 +1,5 @@
+**GLOSSÁRIO**
+
 **abstract:** Utilizado para definir um classe ou um método abstrato.
 
 ![Captura de tela 2022-04-12 110806](https://user-images.githubusercontent.com/101881450/162981715-414fc5d3-08bd-43d1-b04a-2cfc7d7ca5e3.png)
