@@ -23,9 +23,12 @@ Utilizado para abandonar uma estrutura de repetição ou seleção
 (f-j)
   
 > ## **For:**
+Estrutura de repetição. Executa um laço de repetição(loop), até a condição ser atendida, e apenas vai sair desse loop quando a condição  falsa.
 
-g
+> ## **Get:**
+
 h
 i
-j
+> ## **JFrame:**
+ 
 
