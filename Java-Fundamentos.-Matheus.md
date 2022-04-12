@@ -19,16 +19,26 @@ Utilizado para abandonar uma estrutura de repetição ou seleção
 É conjunto de objetos. Uma classe define um tipo de objetos, sendo concreta ou abstrata.
 
 ***
-
-(f-j)
   
 > ## **For:**
 Estrutura de repetição. Executa um laço de repetição(loop), até a condição ser atendida, e apenas vai sair desse loop quando a condição  falsa.
 
-> ## **Get:**
+***
+
+> ## **Getter:**
+Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que foi atribuído para uma classe, método que é utilizando para atribuir um dado é o "setter". Assim, a função "get" serve para importar um valor de outra classe, sendo possível que outra classe consiga ler o valor da variável. Esse método sempre importará um valor.
+
+***
 
 h
-i
+
+***
+
+> ## **int**
+Um tipo de variável utilizada para armazenar somente números inteiros na memória do PC.
+
+***
+
 > ## **JFrame:**
  
 
