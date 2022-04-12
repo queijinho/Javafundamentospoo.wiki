@@ -20,5 +20,6 @@ Utilizado para abandonar uma estrutura de repetição ou seleção
 
 ***
 
+(f-j)
   
 
