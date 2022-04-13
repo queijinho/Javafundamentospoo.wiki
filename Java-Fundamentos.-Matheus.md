@@ -53,3 +53,5 @@ Uma classe que permite a criação de uma caixa de diálogo básica que pode esc
 
 ***
 
+> ## **Static na classe**
+
