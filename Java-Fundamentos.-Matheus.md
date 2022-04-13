@@ -19,6 +19,10 @@ Utilizado para abandonar uma estrutura de repetição ou seleção
 É conjunto de objetos. Uma classe define um tipo de objetos, sendo concreta ou abstrata.
 
 ***
+
+> ## **Float:**
+
+***
   
 > ## **For:**
 Estrutura de repetição. Executa um laço de repetição(loop), até a condição ser atendida, e apenas vai sair desse loop quando a condição  falsa.
@@ -38,6 +42,10 @@ h
 Um tipo de variável utilizada para armazenar somente números inteiros na memória do PC.
 
 ***
+
+
+
+
 
 > ## **JFrame:**
  
