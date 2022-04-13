@@ -29,7 +29,7 @@ Estrutura de repetição. Executa um laço de repetição(loop), até a condiç�
 
 ***
 
-> ## **Getter:**
+> ## **Getter(Get):**
 Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que foi atribuído para uma classe, método que é utilizando para atribuir um dado é o "setter". Assim, a função "get" serve para importar um valor de outra classe, sendo possível que outra classe consiga ler o valor da variável. Esse método sempre importará um valor.
 
 ***
