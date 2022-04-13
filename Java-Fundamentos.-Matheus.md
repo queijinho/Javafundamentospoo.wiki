@@ -43,10 +43,12 @@ Um tipo de variável utilizada para armazenar somente números inteiros na memó
 
 ***
 
-
-
-
-
 > ## **JFrame:**
- 
+
+***
+
+> ## **JOptionPane**
+Uma classe que permite a criação de uma caixa de diálogo básica que pode escrever um valor(JOptionPane.showInputDialog(null)), que seria pedir um valor para o usuário, ou ela apenas ler uma informação(JOptionPane.showMessageDialog(null)), que seria mostrar um elemento.
+
+***
 
