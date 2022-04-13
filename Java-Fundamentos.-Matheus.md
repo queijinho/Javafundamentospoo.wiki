@@ -36,6 +36,7 @@ Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que fo
 
 > ## **Hash**
 
+
 ***
 
 > ## **int**
