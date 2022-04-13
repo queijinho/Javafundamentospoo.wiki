@@ -43,6 +43,10 @@ Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que fo
 
 ***
 
+> ## **Herança**
+
+***
+
 > ## **int**
 Um tipo de variável utilizada para armazenar somente números inteiros na memória do PC.
 
