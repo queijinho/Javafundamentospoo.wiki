@@ -1,4 +1,5 @@
 # **GLOSSÁRIO**
+**Fundamentos de A-Z.**
 
 > ## **1.abstract:** 
 Utilizado para definir um classe ou um método abstrato.
