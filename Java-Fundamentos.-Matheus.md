@@ -37,6 +37,7 @@ Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que fo
 
 > ## **Hash**
 
+
 ***
 
 > ## **Haskell**
@@ -45,6 +46,7 @@ Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que fo
 ***
 
 > ## **Herança**
+É a capacidade de idealizar de idealizar um objeto baseado em outro objeto, ou seja, se a classe principal(pai) existir atributos e métodos, eles vão ser estendidos para uma novo objeto(filho), por exemplo, uma pessoa falecida que deixou um conjunto de bens aos seus sucessores.
 
 ***
 
